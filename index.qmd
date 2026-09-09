@@ -1,8 +1,8 @@
 ---
-title: "Welcome to the 38th meeting of the"
+title: "Welcome to the 39th meeting of the"
 subtitle: "Zurich R User Group"
 title-slide-attributes: 
-  data-notes: "Welcome everyone to the 37th meeting of the Zurich R User group. Before we dive into the official part of today’s event, I’d like to share a few things regarding the R user group organisation and todays agenda.
+  data-notes: "Welcome everyone to the 39th meeting of the Zurich R User group. Before we dive into the official part of today’s event, I’d like to share a few things regarding the R user group organisation and todays agenda.
 You can find all the latest updates, resources, and information about our events on our website. And you can connect with us on LinkedIn and Bluesky. Be sure to follow us there to stay in the loop and engage with the community between meetups."
 format:
   revealjs:
@@ -33,13 +33,16 @@ revealjs-plugins:
 <br><br>
 
 
-[6.20](style="color:#276DC2;") Introduction / Welcome by the organizing team
 
-[6.30](style="color:#276DC2;") Talks (Stéphane Bisinger, Dr. Patrick Schratz)
+[6.45](style="color:#276DC2;") Introduction (R User Group)
 
-[7.40](style="color:#276DC2;") Take the Stage: Pitching job ads, ideas, events, ...
+[6.50](style="color:#276DC2;") Introduction (Eva Blozik, SWICA)
 
-[7.50-9.30](style="color:#276DC2;") Apéro 🍻 🎉 💫
+[7.00](style="color:#276DC2;") Talks (Jonathan Zufferey, Reto Jörg, Simon Schwab)
+
+[8.10](style="color:#276DC2;") Take the Stage: Pitching job ads, ideas, events, …
+
+[8.15 - 9.30](style="color:#276DC2;") Apéro 🍻 🎉 💫
 
 <br>
 
@@ -138,7 +141,7 @@ So who is us? We’re a relatively new group of organizers, the six of us who or
 
 
 
-# Thank you KOF! 
+# Thank you SWICA! 
 <br>
 
 [Thank you Speakers!]{.large-text}
