@@ -1,1 +1,1 @@
-Sitemap: https://Zurich-R-User-Group.github.io/zrug-intro/sitemap.xml
+Sitemap: https://Zurich-R-User-Group.github.io/intro/sitemap.xml
